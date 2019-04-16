@@ -46,6 +46,7 @@ This guide is written assuming you are using a [CENTOS AWS Image](https://aws.am
 	export JAVA_HOME=/path/to/java (ex: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.201.b09-2.el7_6.x86_64/)
 	export SPARK_HOME=/path/to/spark
 	export HADOOP_HOME=/path/to/hadoop
+        export PYSPARK_PYTHON=/usr/opt/anaconda3/bin/python
 	export PYSPARK_DRIVER_PYTHON=jupyter
 	export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 	export MAVEN_HOME=/path/to/maven
