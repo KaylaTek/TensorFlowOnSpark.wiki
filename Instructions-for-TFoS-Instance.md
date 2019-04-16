@@ -3,6 +3,10 @@ Steps 1-13 have already been done in the AWS-SNAPSHOT: TFoS_Setup.
 
 This guide is written assuming you are using a [CENTOS AWS Image](https://aws.amazon.com/marketplace/pp/B00O7WM7QW?qid=1555441215491&sr=0-1&ref_=srh_res_product_title)
 
+AWS security group: create a security group with two rules
+* Allow all traffic from your IP
+* Allow all traffic from members of the security group
+
 1. Update Environment
 
 `sudo yum update -y`
